@@ -49,4 +49,23 @@ Returns a control button, i.e. a button in the top row. The allowed values for `
 * **'release'**, **callback** register a callback for when a button is released.
 
 The callbacks are functions that accept one `Button` argument. 
+
+### `Button`
+An object to interact with a physical button.
+
+#### `turn`
+##### arguments
+* **'color'** the color the button should turn in to.
+
+The allowed colors are `'off', 'red', 'green', 'orange'`. To change or add color names, alter `launchpad.defaults.paintNames`.
+
+#### `paint`
+##### arguments
+* **hash** a hash of paint values
+
+The `hash` arguments should have the keys `red` and `green` and values in the range `[0, 1, 2, 3]`.
+
+#### `isControl`
+Return `true` if the button is a control button, `false` otherwise.
+
 [launchpadjs]: https://github.com/dvberkel/LaunchpadJS
