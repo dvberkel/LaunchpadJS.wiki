@@ -23,4 +23,19 @@ navigator
 ## `Launchpad`
 Object that interfaces with the physical Launchpad. You can use it to either lookup buttons or register `press` and `release` events.
 
+### `#button`
+#### arguments
+* **id** the *id* for the button 
+or
+* **x**, **y** the x and y coordinates for the button
+
+Returns a `Button` from the Launchpad. Each button has an `id` that can be found from the `x` and `y` coordinates in the following fashion.
+
+```js
+var id = 16 * y + x;
+```
+
+The allowed `x` values are `[0, 1, 2, 3, 4, 5, 6, 7, 8]` and the allowed `y` values are `[0, 1, 2, 3, 4, 5, 6, 7]`.
+
+### `#controlButton`
 [launchpadjs]: https://github.com/dvberkel/LaunchpadJS
