@@ -1,4 +1,4 @@
-This page describes the public API of [LaunchpadJS][launchpadjs].
+This page describes the public API of [LaunchpadJS][launchpadjs]. To see it in use, look at the [example][]
 
 ## `launchpad`
 The `launchpad` namespace is used to expose all the functionality that [LaunchpadJS][launchpadjs] offers.
@@ -69,3 +69,4 @@ The `hash` arguments should have the keys `red` and `green` and values in the ra
 Return `true` if the button is a control button, `false` otherwise.
 
 [launchpadjs]: https://github.com/dvberkel/LaunchpadJS
+[example]: https://github.com/dvberkel/LaunchpadJS/wiki/Launchpad-Paint-Example
