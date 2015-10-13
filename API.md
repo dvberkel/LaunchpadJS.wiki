@@ -19,4 +19,8 @@ navigator
         };
     });
 ```
+
+## `Launchpad`
+Object that interfaces with the physical Launchpad. You can use it to either lookup buttons or register `press` and `release` events.
+
 [launchpadjs]: https://github.com/dvberkel/LaunchpadJS
