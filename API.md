@@ -25,9 +25,9 @@ Object that interfaces with the physical Launchpad. You can use it to either loo
 
 ### `#button`
 #### arguments
-* **id** the *id* for the button 
+* **id** the `id` for the button 
 or
-* **x**, **y** the x and y coordinates for the button
+* **x**, **y** the `x` and `y` coordinates for the button
 
 Returns a `Button` from the Launchpad. Each button has an `id` that can be found from the `x` and `y` coordinates in the following fashion.
 
