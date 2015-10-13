@@ -42,4 +42,11 @@ The allowed `x` values are `[0, 1, 2, 3, 4, 5, 6, 7, 8]` and the allowed `y` val
 * **id** the `id` for the button
 
 Returns a control button, i.e. a button in the top row. The allowed values for `id` are `[0, 1, 2, 3, 4, 5, 6, 7]`.
+
+#### `#on`
+##### arguments
+* **'press'**, **callback** register a callbacks for when a button is pressed or
+* **'release'**, **callback** register a callback for when a button is released.
+
+The callbacks are functions that accept one `Button` argument. 
 [launchpadjs]: https://github.com/dvberkel/LaunchpadJS
