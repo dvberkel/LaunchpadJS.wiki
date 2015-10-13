@@ -1,0 +1,1 @@
+This page describe the public API of `LaunchpadJS`.
