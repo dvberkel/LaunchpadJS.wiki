@@ -4,7 +4,7 @@ This page describes the public API of [LaunchpadJS][launchpadjs]. To see it in u
 The `launchpad` namespace is used to expose all the functionality that [LaunchpadJS][launchpadjs] offers.
 
 ### `#connect`
-The `connect` method is used to create a connection with a Launchpad. Per default it tries to connect to a `Launchpad Mini`. You override the default by providing an options hash as argument with a key 'name' and value the name of the corresponding Launchpad.
+The `connect` method is used to create a connection with a Launchpad. Per default it tries to connect to a `Launchpad Mini`. You override the default by providing an options hash as argument with a key `name` and value the name of the corresponding Launchpad.
 
 `connect` returns a promise. If the promise resolves correctly it returns a `Launchpad`.
 
