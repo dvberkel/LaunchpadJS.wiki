@@ -23,6 +23,9 @@ navigator
 ### `Launchpad`
 Object that interfaces with the physical Launchpad. You can use it to either lookup buttons or register `press` and `release` events.
 
+#### `#clear`
+Turns off all the buttons of the Launchpad.
+
 #### `#button`
 ##### arguments
 * **id** the `id` for the button 
